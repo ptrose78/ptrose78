@@ -1,26 +1,31 @@
-
 # Paul Rose
 
-### LabVIEW Developer | Test Systems Engineer | Instrumentation & Data Acquisition
+### LabVIEW Developer | Test Systems Engineer | Data Acquisition & Control Systems
 
-Mechanical Engineer with experience in test automation, instrumentation integration, data acquisition, and software development.
+Mechanical Engineer (M.S.) specializing in automated test systems, instrumentation integration, feedback control, and data acquisition (DAQ). With prior engineering experience developing automated test architectures at **Boeing** and **GE Healthcare**, I build software-driven measurement and control systems that bridge physical hardware with reliable data pipelines.
 
-Currently developing independent engineering applications focused on measurement systems, instrument communication, signal processing, and automated testing.
+Currently focused on independent engineering applications combining **LabVIEW**, **NI-DAQmx**, hardware/software integration, and structured test-data management.
 
-### Technical Skills
+---
 
-- **LabVIEW:** NI-DAQmx, QMH Architecture, VISA, TCP/IP, TDMS
-- **Instrumentation:** Data Acquisition, Sensor Integration, Serial Communication, Test Automation
-- **Programming:** Python, JavaScript, TypeScript
-- **Databases:** SQLite, SQL, MySQL
-- **Software Development:** Git, GitHub, React, Next.js, Node.js
+### Core Technical Stack
 
-### Featured Engineering Projects
+- **LabVIEW & NI Ecosystem:** NI-DAQmx, NI-VISA, NI MAX; Queued Message Handler (QMH), State Machine & TCP/IP Client-Server Architectures
+- **Instrumentation & Control:** Data Acquisition (Analog/Digital I/O), Sensor Integration, Closed-Loop Feedback Control, RS-232 / Serial Communication, Automated Test Sequencing
+- **Signal Processing & Test Analysis:** FFT Spectral Analysis, Time-Domain RMS, Calibration Analysis
+- **Data Management & Tooling:** SQLite, TDMS, Git, GitHub, JSON
 
-- [Vibration Monitor](https://github.com/ptrose78/Vibration_Monitor) – Multi-channel vibration monitoring, Python signal processing, and equipment diagnostics.
-- [Automated Sensor Calibration System](https://github.com/ptrose78/Automated-Calibration-and-Test-System) – LabVIEW-based automated sensor calibration and measurement analysis.
-- [Client-Server Instrumentation Architecture](https://github.com/ptrose78/Client-Server-Instrumentation-Architecture) – Modular instrument integration using TCP/IP and JSON messaging.
+---
 
-### Professional Development
+### Featured Engineering Repositories
 
-Preparing for National Instruments Certified LabVIEW Developer (CLD) and Architect (CLA) certification exams.
+- **[Vibration Monitor](https://github.com/ptrose78/Vibration_Monitor)** – Multi-channel vibration DAQ system pairing LabVIEW with a Python helper script over TCP/IP (JSON) for real-time FFT spectral analysis, RMS acceleration, peak-frequency detection, and equipment health diagnostics.
+- **[Automated Sensor Calibration System](https://github.com/ptrose78/Automated-Calibration-and-Test-System)** – LabVIEW and NI-DAQmx calibration rig featuring dynamic ascending/descending setpoint sequencing, closed-loop control, and SQLite test-run logging.
+- **[Client-Server Instrumentation Architecture](https://github.com/ptrose78/Client-Server-Instrumentation-Architecture)** – Modular multi-instrument communication framework integrating a Queued Message Handler (QMH) architecture with TCP/IP client-server messaging and JSON payloads.
+
+---
+
+### Certifications & Focus
+
+- Preparing for National Instruments **Certified LabVIEW Associate Developer (CLD)** and **Certified LabVIEW Architect (CLA)** certifications.
+- Open to roles in **industrial automation, test systems engineering, instrumentation, and computer-based control/DAQ**.
