@@ -19,9 +19,9 @@ Currently focused on independent engineering applications combining **LabVIEW**,
 
 ### Featured Engineering Repositories
 
+- **[Client-Server Instrumentation Architecture](https://github.com/ptrose78/Client-Server-Instrumentation-Architecture)** – Modular multi-instrument communication framework integrating a Queued Message Handler (QMH) architecture with TCP/IP client-server messaging and JSON payloads.
 - **[Vibration Monitor](https://github.com/ptrose78/Vibration_Monitor)** – Multi-channel vibration DAQ system pairing LabVIEW with a Python helper script over TCP/IP (JSON) for real-time FFT spectral analysis, RMS acceleration, peak-frequency detection, and equipment health diagnostics.
 - **[Automated Sensor Calibration System](https://github.com/ptrose78/Automated-Calibration-and-Test-System)** – LabVIEW and NI-DAQmx calibration rig featuring dynamic ascending/descending setpoint sequencing, closed-loop control, and SQLite test-run logging.
-- **[Client-Server Instrumentation Architecture](https://github.com/ptrose78/Client-Server-Instrumentation-Architecture)** – Modular multi-instrument communication framework integrating a Queued Message Handler (QMH) architecture with TCP/IP client-server messaging and JSON payloads.
 
 ---
 
